@@ -1,6 +1,6 @@
 # LoRA adaptation of VisionLLMv2 for PPE and incident detection
 
-Master 2 research, ENSPY, University of Yaoundé I. Author: Flora Pansy Nkwenti. Supervisor: Pr Bernabé Batchakui.
+Master's Research, ENSPY, University of Yaoundé I. Author: Flora Pansy Nkwenti.
 
 ## Problem
 
